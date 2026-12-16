@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/HW-38-react/static/css/main.d3d563db.css",
+    "main.js": "/HW-38-react/static/js/main.fa08da22.js",
+    "index.html": "/HW-38-react/index.html",
+    "main.d3d563db.css.map": "/HW-38-react/static/css/main.d3d563db.css.map",
+    "main.fa08da22.js.map": "/HW-38-react/static/js/main.fa08da22.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3d563db.css",
+    "static/js/main.fa08da22.js"
+  ]
+}
